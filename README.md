@@ -1,2 +1,5 @@
 # engenhariasoft
-Exercícios dos cursos de engenharia de qualidade de sotware - EBAC
+Auditoria de Qualidade - IPHONE 7 PLUS:
+Meu objetivo com esta auditoria é avaliar detalhadamente o dispositivo sob diferentes dimensões de qualidade — durabilidade, materiais, usabilidade, performance, acessibilidade, manutenção, sustentabilidade e valor percebido — buscando evidenciar não apenas sua performance técnica, mas também a experiência prática do usuário ao longo do tempo.
+Por ter sido meu aparelho principal, pude observar de perto sua confiabilidade, seu comportamento em uso contínuo e as implicações de desgaste natural, como a perda de bateria e a queda de performance. Essa vivência me permite realizar uma análise criteriosa, fundamentada em dados objetivos de uso real, e não apenas em especificações técnicas.
+Assim, a presente auditoria busca não apenas apontar conformidades e não conformidades do iPhone 7 Plus, mas também fornecer subsídios para decisões futuras, seja no sentido de manutenção, substituição ou aprimoramento de requisitos de qualidade em produtos similares
